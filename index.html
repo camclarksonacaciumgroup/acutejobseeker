@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pulse Acute - Job Seeker Registration</title>
+    <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+</head>
+<body style="margin: 0; padding: 0;">
+    <div id="root"></div>
+
+    <script type="text/babel">
+        // Use React hooks from the global window object
+        const { useState, useEffect } = React;
+
+        // --- PASTE YOUR BRAND, STEPS, AND CONSTANTS HERE ---
+        const BRAND = {
+          navy: "#002c5b",
+          teal: "#0891b2",
+          tealLight: "#06b6d4",
+          tealPale: "#ecfeff",
+          sky: "#e0f2fe",
+          slate: "#0f172a",
+          warmGray: "#f8fafc",
+          border: "#e2e8f0",
+          error: "#dc2626",
+          errorBg: "#fef2f2",
+          success: "#16a34a",
+        };
+
+        const STEPS = [
+          { id: "eligibility", label: "Eligibility", icon: "🛂" },
+          { id: "details", label: "Your Details", icon: "👤" },
+          { id: "address", label: "Address", icon: "📍" },
+          { id: "experience", label: "Experience", icon: "💼" },
+          { id: "availability", label: "Availability", icon: "📅" },
+          { id: "consent", label: "Consent", icon: "✓" },
+        ];
+
+        // ... (Include all other constants: COUNTRIES, STATES, ROLES, etc.)
+
+        function AcuteJobSeekerRegistration() {
+            const [step, setStep] = useState(0);
+            // ... (The rest of your logic from index.jsx goes here)
+
+            return (
+                <div style={{ minHeight: "100vh", backgroundColor: "#f1f5f9" }}>
+                   {/* Your component UI */}
+                </div>
+            );
+        }
+
+        // Render the app
+        const root = ReactDOM.createRoot(document.getElementById('root'));
+        root.render(<AcuteJobSeekerRegistration />);
+    </script>
+</body>
+</html>
